@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Snake Crawl Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+
+  <!-- Scoreboard -->
+  <div class="scoreboard">
+    <div>Score: <span id="score">0</span></div>
+    <div>High Score: <span id="highScore">0</span></div>
+  </div>
+
+  <!-- Theme & Grid Controls -->
+  <div class="controls">
+    <label for="gridFill">Grid Fill:</label>
+    <select id="gridFill">
+      <option value="#1e1e1e">Charcoal Black</option>
+      <option value="#ffffff">Pure White</option>
+      <option value="#1b263b">Midnight Blue</option>
+      <option value="#1b4332">Forest Green</option>
+      <option value="#f8edeb">Soft Cream</option>
+    </select>
+
+    <label for="gridColor">Grid Lines:</label>
+    <select id="gridColor">
+      <option value="#333333">Gray</option>
+      <option value="#00ff88">Neon Green</option>
+      <option value="#00d4ff">Cyan Blue</option>
+      <option value="#ff4d6d">Coral Red</option>
+      <option value="#ffd166">Gold</option>
+    </select>
+
+    <label class="toggle-label">
+      <input type="checkbox" id="themeToggle" checked>
+      Outer Dark Mode
+    </label>
+  </div>
+
+  <div class="game-container">
+    <canvas id="gameCanvas" width="400" height="400"></canvas>
+    <div id="gameOverScreen" class="hidden">
+      <h2>Game Over!</h2>
+      <p>Final Score: <span id="finalScore">0</span></p>
+      <button id="restartBtn">Play Again</button>
+    </div>
+  </div>
+
+  <p class="hint">Use <strong>Arrow Keys</strong> or <strong>W A S D</strong> to move</p>
+
+  <script src="script.js"></script>
+</body>
+</html>
